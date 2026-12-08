@@ -1,0 +1,14 @@
+node_modules/
+data/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.direnv/
+result
+result-*
+__pycache__/
+voice-sidecar/.venv/
+voice-sidecar/models/

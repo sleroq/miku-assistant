@@ -1,0 +1,34 @@
+{
+  "name": "miku-assistant",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.4",
+  "scripts": {
+    "start": "bun src/main.ts",
+    "dev": "bun --watch src/main.ts",
+    "probe:mini": "bun src/scripts/probe-mini.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test src",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
+    "lint": "oxlint --deny-warnings src oxlint.config.ts",
+    "lint:fix": "oxlint --deny-warnings --fix src oxlint.config.ts"
+  },
+  "dependencies": {
+    "@earendil-works/chord": "1.5.2",
+    "@earendil-works/pi-ai": "1.5.2",
+    "@earendil-works/pi-codemode": "1.5.2",
+    "@earendil-works/pi-durable": "1.5.2",
+    "@earendil-works/pi-schema": "1.5.2",
+    "cron-parser": "5.5.0",
+    "defuddle": "0.19.13",
+    "just-bash": "3.6.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.4",
+    "oxlint": "1.79.0",
+    "oxlint-tsgolint": "7.0.2006",
+    "typescript": "6.0.3"
+  }
+}
